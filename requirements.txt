@@ -1,0 +1,5 @@
+numpy
+streamlit
+simulation
+pandas
+matplotlib
